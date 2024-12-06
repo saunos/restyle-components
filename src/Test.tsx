@@ -1,4 +1,4 @@
-/** @jsxImportSource @saunos/restyle-components */
+/** @jsxImportSource .. */
 
 import { FC } from 'react';
 

@@ -4,7 +4,7 @@ import ReactJSXRuntime from 'react/jsx-runtime';
 
 import { createRestyleProps } from './create-restyle-props';
 import { ForwardRefWrapper } from './forward-ref-wrapper';
-export * from './types';
+export type { RestyleComponentsJSX as JSX } from './types';
 
 export const Fragment = ReactJSXRuntime.Fragment;
 
