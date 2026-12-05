@@ -2,8 +2,8 @@
 import * as React from 'react';
 import ReactJSXRuntimeDev from 'react/jsx-dev-runtime';
 
-import { createRestyleProps } from './create-restyle-props';
-import { ForwardRefWrapper } from './forward-ref-wrapper';
+import { createRestyleProps } from './create-restyle-props.ts';
+import { ForwardRefWrapper } from './forward-ref-wrapper.ts';
 
 export const Fragment = ReactJSXRuntimeDev.Fragment;
 
