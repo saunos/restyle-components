@@ -3,9 +3,14 @@
   "version": "0.2.0",
   "type": "module",
   "description": "JSX source transformation for Restyle and React components",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saunos/restyle-components.git"
+  },
   "scripts": {
     "build": "tsc && node scripts/add-extensions.js",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "tsc --noEmit"
   },
   "module": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -34,6 +39,9 @@
     "jsx-runtime",
     "jsx-dev-runtime"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
   "sideEffects": false,
   "keywords": [],
   "author": "",
